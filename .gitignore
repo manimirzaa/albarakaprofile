@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment files (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+
+# OS generated
+Thumbs.db
+ehthumbs.db
